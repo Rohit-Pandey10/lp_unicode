@@ -6,3 +6,15 @@ task1/.DS_Store
 lp_backend/node_modules/
 lp_backend/.env
 lp_backend/.DS_Store
+
+# Agent / process / scratch files
+graphify-out/
+review-output/
+DEVSTATE*.md
+DEV_STATE*.md
+GEMINI*
+CLAUDE*
+AGENTS*
+.agent*
+bundle-stats.html
+artifacts/

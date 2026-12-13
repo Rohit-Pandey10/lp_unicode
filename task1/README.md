@@ -12,7 +12,7 @@ An order-processing backend system built with Node.js and JavaScript, progressiv
 ## 📁 Project Structure
 
 ```
-unicode_task1/
+task1/
 ├── data/
 │   ├── customers.json           # Original customer dataset
 │   ├── products.json            # Original product dataset
@@ -70,7 +70,7 @@ npm run stage4            # Stage 4: Async/await and custom errors
 
 ## 🛠 Stage-by-Stage Implementation
 
-### Stage 1 — Build the Order Engine (`src/stage1_orderEngine.js`)
+### Stage 1 — Build the Order Engine (`src/stage1/orderEngine.js`)
 - `calculateSubtotal(orderOrItems, products)`: Sums `product.price * item.quantity`.
 - `calculateDiscount(subtotal)`:
   - `< ₹2000`: 0%
@@ -82,7 +82,7 @@ npm run stage4            # Stage 4: Async/await and custom errors
 - `getOrderById(orderId, orders)`: Retrieves order matching `id`.
 - `getOrdersByCustomer(customerId, orders)`: Filters orders by `customerId`.
 
-### Stage 2 — Manipulate & Analyse the Data (`src/stage2_dataAnalysis.js`)
+### Stage 2 — Manipulate & Analyse the Data (`src/stage2/dataAnalysis.js`)
 - `getAllOrderTotals(orders, products)`: Transforms orders using `map()`.
 - `calculateTotalRevenue(orders, products)`: Computes total revenue using `reduce()`.
 - `calculateAverageOrderValue(orders, products)`: Calculates average order value.
@@ -96,10 +96,10 @@ Simulates backend latency with `setTimeout()`:
 - **Callbacks (`orderCallbacks.js`, `runCallbacks.js`)**: Core operations `getCustomerCallback`, `getProductsCallback`, `checkStockCallback`, `processPaymentCallback`, `createOrderCallback`, and nested callback pipeline `processOrderWithCallbacks`.
 - **Promises (`orderPromises.js`, `runPromises.js`)**: Promise wrappers `getCustomer`, `getProducts`, `checkStock`, `processPayment`, `createOrder`, and Promise-chain pipeline `processOrderWithPromises`.
 
-### Stage 4 — Async/Await + Error Handling (`src/stage4_asyncAwait.js`)
+### Stage 4 — Async/Await + Error Handling (`src/stage4/asyncAwait.js`)
 - Refactored using `async function processOrder(orderIdOrPayload)`.
 - Flow: `Customer → Products → Stock → Payment → Create Order`.
-- Custom error hierarchy (`src/errors/customErrors.js`):
+- Custom error hierarchy (`src/stage4/asyncAwait.js`):
   - `OrderProcessingError` (Base)
   - `CustomerNotFoundError`
   - `ProductNotFoundError`

@@ -301,6 +301,3 @@ Save the following JSON as `task2-auth.postman_collection.json`, then import it 
   ]
 }
 ```
-
-### Task 3 Auction Collection
-Import the file `task3-auction.postman_collection.json` located directly in the root of this project. It is pre-configured with all auction endpoints, role headers, multipart image uploads, search, and query filters.
